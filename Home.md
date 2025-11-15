@@ -2,7 +2,7 @@ Welcome to the SHERIN_AI-OS-FS wiki!
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Sherin OS - GitHub Wiki Documentation Structure</h1>
+<!--StartFragment--><html><head></head><body><h1>Sherin AI Ecosystem</h1>
 <h2>📚 Wiki Organization</h2>
 <h3><strong>Home Page (Wiki Index)</strong></h3>
 <hr>
