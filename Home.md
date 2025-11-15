@@ -7,64 +7,9 @@ Welcome to the SHERIN_AI-OS-FS wiki!
 <h3><strong>Home Page (Wiki Index)</strong></h3>
 <hr>
 <h1>🌌 SHERIN_AI-OS-FS </h1>
-<p><strong>"Code to Decode the Universe"</strong></p>
-<blockquote>
 <p>Self-Upgrading AI Model + Emotional Operating System + Secure File System</p>
-</blockquote>
-<p><a href="https://claude.ai/chat/LICENSE"><img src="https://img.shields.io/badge/License-Proprietary-red.svg" alt="License"></a>
-<a href="https://claude.ai/chat/dcf62aff-5be6-44cf-ab27-ffd9ebd1ae09"><img src="https://img.shields.io/badge/Status-Active_Development-green.svg" alt="Status"></a>
-<a href="https://claude.ai/chat/dcf62aff-5be6-44cf-ab27-ffd9ebd1ae09"><img src="https://img.shields.io/badge/Version-3.0-blue.svg" alt="Version"></a></p>
-<hr>
-<h2>🎯 Quick Navigation</h2>
-<h3>Getting Started</h3>
-<ul>
-<li><a href="https://claude.ai/chat/What-is-Sherin-OS">What is Sherin OS?</a></li>
-<li><a href="https://claude.ai/chat/Core-Philosophy">Core Philosophy</a></li>
-<li><a href="https://claude.ai/chat/Quick-Start-Guide">Quick Start Guide</a></li>
-<li><a href="https://claude.ai/chat/Installation">Installation</a></li>
-</ul>
-<h3>Architecture</h3>
-<ul>
-<li><a href="https://claude.ai/chat/System-Overview">System Overview</a></li>
-<li><a href="https://claude.ai/chat/Model-System">Model System</a></li>
-<li><a href="https://claude.ai/chat/Operating-System">Operating System</a></li>
-<li><a href="https://claude.ai/chat/File-System-SHFS">File System (SHFS)</a></li>
-<li><a href="https://claude.ai/chat/Security-Architecture">Security Architecture</a></li>
-</ul>
-<h3>Features</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Voice-Driven-OS">Voice-Driven OS</a></li>
-<li><a href="https://claude.ai/chat/Emotional-Avatar-System">Emotional Avatar System</a></li>
-<li><a href="https://claude.ai/chat/Real-World-Vision">Real-World Vision</a></li>
-<li><a href="https://claude.ai/chat/Multimedia-Intelligence">Multimedia Intelligence</a></li>
-<li><a href="https://claude.ai/chat/Noise-Cancellation">Noise Cancellation</a></li>
-</ul>
-<h3>Hardware</h3>
-<ul>
-<li><a href="https://claude.ai/chat/HoloLink-Device">HoloLink Device</a></li>
-<li><a href="https://claude.ai/chat/Hardware-Requirements">Hardware Requirements</a></li>
-</ul>
-<h3>Development</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Developer-Guide">Developer Guide</a></li>
-<li><a href="https://claude.ai/chat/API-Reference">API Reference</a></li>
-<li><a href="https://claude.ai/chat/Universal-Languages">Universal Languages</a></li>
-<li><a href="https://claude.ai/chat/Contributing">Contributing</a></li>
-</ul>
-<h3>Advanced Topics</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Zero-Payload-Model">Zero-Payload Model</a></li>
-<li><a href="https://claude.ai/chat/Self-Upgrading-System">Self-Upgrading System</a></li>
-<li><a href="https://claude.ai/chat/Emergency-Communication">Emergency Communication</a></li>
-<li><a href="https://claude.ai/chat/Light-Based-Data-Transfer">Light-Based Data Transfer</a></li>
-</ul>
-<h3>Legal &amp; Policy</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Safety-Manifest">Safety Manifest</a></li>
-<li><a href="https://claude.ai/chat/Privacy-Policy">Privacy Policy</a></li>
-<li><a href="https://claude.ai/chat/Security-Policy">Security Policy</a></li>
-</ul>
-<hr>
+<p>The Sherin model operates with zero payload, performing at full power using as little as 0.5 GPU. It is designed to run even on small or low-power devices — no workstation, no cloud dependency, no latency. The model is multi-times faster and more accurate than conventional systems, constantly self-learning and adapting without manual updates.</p>
+
 <h2>🚀 What Makes Sherin OS Unique?</h2>
 <h3><strong>Zero Dependencies</strong></h3>
 <pre><code>❌ No OpenAI API
