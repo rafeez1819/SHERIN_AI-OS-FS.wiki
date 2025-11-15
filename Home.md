@@ -6,7 +6,7 @@ Welcome to the SHERIN_AI-OS-FS wiki!
 <h2>📚 Wiki Organization</h2>
 <h3><strong>Home Page (Wiki Index)</strong></h3>
 <hr>
-<h1>🌌 Sherin OS - Complete Documentation</h1>
+<h1>🌌 SHERIN_AI-OS-FS </h1>
 <p><strong>"Code to Decode the Universe"</strong></p>
 <blockquote>
 <p>Self-Upgrading AI Model + Emotional Operating System + Secure File System</p>
